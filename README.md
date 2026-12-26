@@ -1,11 +1,6 @@
 # BazaarHub – Multi-Seller E-Commerce Marketplace
 
-A responsive marketplace website inspired by Flipkart and Meesho, built with HTML, CSS and JavaScript as an internship project.
-
-**Live demo:** add your GitHub Pages link here
-
-## Current status
-
+A responsive marketplace website inspired by Flipkart and Meesho, built with HTML, CSS and JavaScript
 This is a **frontend-only demo**. It has no backend server or database yet.
 
 - Products, shops and reviews are sample data.
